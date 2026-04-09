@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sweet Sensi - Musica, Cultura e Informa&ccedil;&atilde;o</title>
+  <meta name="description" content="Mat&eacute;rias da Sweet Sensi sobre m&uacute;sica, eventos, imagem, esporte e comportamento." />
+  <link rel="icon" type="image/png" href="../assets/logo-sweet-white.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,900;1,700;1,900&family=Oswald:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-page="list">
+  <header class="editorial-hero">
+    <div class="editorial-topbar">
+      <a class="editorial-logo" href="../index.html" aria-label="Voltar para o site principal da Sweet Sensi">
+        <img src="../assets/logo-sweet-white.png" alt="Logo Sweet Sensi" />
+      </a>
+
+      <div class="editorial-links">
+        <a class="editorial-link is-active" href="./index.html">Mat&eacute;rias</a>
+        <a class="editorial-back" href="../index.html">Voltar ao site</a>
+      </div>
+    </div>
+
+    <div class="editorial-hero-inner">
+      <div class="editorial-hero-copy">
+        <p class="editorial-kicker">Mat&eacute;rias</p>
+        <h1 class="editorial-title">Leitura Completa</h1>
+        <p class="editorial-copy">Um espa&ccedil;o com entrevistas, coberturas e editoriais</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="editorial-main">
+    <section class="editorial-section">
+      <div class="section-head section-head-inline">
+        <div>
+          <p class="section-kicker">&Uacute;ltimas publica&ccedil;&otilde;es</p>
+          <h2 class="section-title">Arquivo da revista</h2>
+        </div>
+      </div>
+
+      <div id="materiasGrid" class="materias-grid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <section class="editorial-newsletter" aria-label="Newsletter da Sweet Sensi">
+    <div class="editorial-newsletter-inner">
+      <div class="editorial-newsletter-copy">
+        <p class="section-kicker">Newsletter</p>
+        <h2 class="editorial-newsletter-title">Receba novas mat&eacute;rias</h2>
+        <p class="editorial-newsletter-text">Entre na lista para acompanhar entrevistas, coberturas e editoriais assim que entrarem no portal.</p>
+      </div>
+
+      <form class="editorial-newsletter-form" name="newsletter" method="POST" action="/" accept-charset="UTF-8" data-netlify="true" netlify-honeypot="bot-field" data-newsletter-form>
+        <input type="hidden" name="form-name" value="newsletter" />
+        <input type="hidden" name="origem" value="sweet-sensi-materias" />
+        <p class="editorial-newsletter-honeypot">
+          <label>N&atilde;o preencha este campo <input name="bot-field" /></label>
+        </p>
+
+        <label class="editorial-newsletter-field" for="editorialNewsletterEmail">
+          <span class="newsletter-label">Seu email</span>
+          <input id="editorialNewsletterEmail" type="email" name="email" placeholder="voce@email.com" required autocomplete="email" />
+        </label>
+
+        <button class="editorial-newsletter-submit" type="submit">Quero receber</button>
+        <p class="editorial-newsletter-feedback" data-newsletter-feedback aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+  <footer>
+    <div class="footer-inner">
+      <a class="footer-logo" href="../index.html" aria-label="Voltar para a home da Sweet Sensi">
+        <img src="../assets/logo-sweet-white.png" alt="Logo Sweet Sensi" />
+      </a>
+      <ul class="footer-links">
+        <li><a href="../index.html#sobre">Sobre</a></li>
+        <li><a href="./index.html">Mat&eacute;rias</a></li>
+        <li><a href="../index.html#turntable" class="footer-scratch">Scratch Session</a></li>
+        <li><a href="../index.html#projetos">Projetos</a></li>
+        <li><a href="../index.html#youtube">YouTube</a></li>
+        <li><a href="../index.html#loja">Loja</a></li>
+        <li><a href="../index.html#apoie" class="footer-apoie">Apoie</a></li>
+        <li><a href="../index.html#newsletter">Newsletter</a></li>
+        <li><a href="../index.html#contato">Contato</a></li>
+      </ul>
+      <p class="footer-copy">&copy; 2026 Sweet Sensi. SP, Brasil.</p>
+    </div>
+  </footer>
+<script src="./config.js"></script>
+  <script src="./posts.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
